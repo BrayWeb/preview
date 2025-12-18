@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.lilita-one-regular {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.ubuntu-regular {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.into{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    background-color: #000000;
+    color: white;
+}
+
+.into i {
+    margin-left: 40%;
+    margin-right: 5%;
+}
+
+.into span{
+    text-decoration:underline;
+}
+.top-bar {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: auto auto;
+    gap: 12px 20px;
+    background-color: white;
+    padding: 12px 30px;
+    color: black;
+    border-bottom: 4px solid #928c88;
+    font-family: "lilita one";
+    
+}
+
+.info {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+.logo h1 {
+    font-family: "lilita one";
+}
+.logo img {
+    height: 45px;
+}
+
+.buscador-container {
+    position: relative;
+}
+
+.buscador-container i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    
+
+}
+
+.buscador-container input {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px 15px 10px 40px;
+    border-radius: 6px;
+    border: none;
+    background: #F0F0F0;
+
+}
+
+.acciones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding: 12px 10px;
+    background: #fffafa;
+    flex-wrap: wrap;
+    font-family: "ubuntu";
+}
+
+.menu a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 14px;
+}
+
+.banner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.banner {
+    position: relative;
+    height: 100vh;
+    background-image: url("img/Rectangle\ 2.png");
+    background-size: cover;
+    
+}
+
+.categoria-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.categoria {
+    border-radius: 8px;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+    transition: transform 0.2s ease;
+}
+.categoria h2{
+    margin:5px;
+    font-family: "lilita one";
+    font-size: 64px;
+    text-align:left;
+}
+
+.categoria span{
+    margin: 10px;
+    font-family: "ubuntu";
+    font-size: 16px;
+}
+.categoria button{
+    margin:20px;
+    background-color: #000000;
+    color: white;
+    width: 150px;
+    height: 45px;
+    border-radius: 50px;
+}
+
+.categoria p{
+    font-family: "ubuntu";
+    font-size: 16px;
+}
+
+.categoria2 {
+    display: flex;
+    gap: 50px;
+}
+
+.categoria2 h2{
+    font-family: "lilita one";
+    font-size: 40px;
+}
+
+.marcas {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    background-color: #000000;
+    color: white;
+}
+
+.marcas2 {
+    display: flex;
+    justify-content: center;
+    margin: 40px;
+}
